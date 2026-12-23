@@ -44826,14 +44826,12 @@
     "attack_level": "1"
   },
   {
-    "examine": "A large dim looking humanoid.",
-    "melee_animation": "2100",
-    "range_animation": "359",
+    "examine": "Big, ugly, and smelly.",
+    "melee_animation": "11416",
     "attack_speed": "6",
     "magic_level": "1",
-    "defence_animation": "360",
-    "magic_animation": "359",
-    "death_animation": "8576",
+    "defence_animation": "11417",
+    "death_animation": "11418",
     "name": "Ogre",
     "defence_level": "54",
     "safespot": null,
@@ -46412,7 +46410,7 @@
     "attack_level": "1"
   },
   {
-    "examine": "",
+    "examine": "If I didn't know better, I'd swear there's something in there...",
     "name": "Suspicious water",
     "defence_level": "1",
     "safespot": null,
@@ -50899,7 +50897,7 @@
     "melee_animation": "3146",
     "attack_speed": "4",
     "poisonous": "false",
-    "respawn_delay": "100",
+    "respawn_delay": "450",
     "weakness": "4",
     "magic_animation": "5443",
     "death_animation": "3147",
